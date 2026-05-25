@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.sqlite
+reports/*
+!reports/.gitkeep
+.env
+
+# Existing local learning folders that are not part of this project.
+01_Basics/
+02_DataScience/
+Python for Data Analysis/

@@ -1,0 +1,177 @@
+sources:
+  - name: UC Berkeley CLTC AI Policy Hub
+    url: https://cltc.berkeley.edu/program/ai-policy-hub/
+    category: fellowship
+    priority: 5
+    keywords:
+      - AI Policy Hub
+      - fellowship
+      - policy
+      - governance
+      - responsible AI
+      - safety
+
+  - name: Stanford HAI Fellowships
+    url: https://hai.stanford.edu/research/fellowship-programs
+    category: fellowship
+    priority: 5
+    keywords:
+      - fellowship
+      - policy
+      - governance
+      - AI
+      - ethics
+      - society
+
+  - name: Stanford HAI Policy Opportunities
+    url: https://hai.stanford.edu/policy/student-opportunities
+    category: fellowship
+    priority: 4
+    keywords:
+      - student opportunities
+      - policy
+      - fellowship
+      - AI
+      - governance
+
+  - name: CCST AI Policy Fellow CDT
+    url: https://ccst.us/ai-policy-fellow-cdt/
+    category: fellowship
+    priority: 5
+    keywords:
+      - AI Policy Fellow
+      - Department of Technology
+      - California
+      - policy
+      - fellowship
+
+  - name: CCST Science Fellows
+    url: https://ccst.us/CCST-Science-Fellows-Program/
+    category: fellowship
+    priority: 4
+    keywords:
+      - fellowship
+      - policy
+      - science
+      - technology
+      - California
+
+  - name: City and County of San Francisco Careers
+    url: https://careers.sf.gov/
+    category: public-sector
+    priority: 4
+    keywords:
+      - emerging technology
+      - artificial intelligence
+      - AI
+      - policy
+      - governance
+      - data
+      - technology
+
+  - name: SF Emerging Technologies Division
+    url: https://www.sf.gov/department-emerging-technologies-division-of-department-of-technology
+    category: public-sector
+    priority: 4
+    keywords:
+      - emerging technologies
+      - artificial intelligence
+      - AI
+      - policy
+      - governance
+      - technology
+
+  - name: RAND Careers
+    url: https://www.rand.org/jobs.html
+    category: think-tank
+    priority: 4
+    keywords:
+      - artificial intelligence
+      - AI
+      - policy
+      - governance
+      - safety
+      - technology
+      - Santa Monica
+
+  - name: OpenAI Careers
+    url: https://openai.com/careers/search/
+    category: frontier-lab
+    priority: 5
+    keywords:
+      - policy
+      - safety
+      - governance
+      - preparedness
+      - risk
+      - frontier
+      - societal
+
+  - name: Anthropic Careers
+    url: https://www.anthropic.com/careers/jobs
+    category: frontier-lab
+    priority: 5
+    keywords:
+      - policy
+      - safety
+      - governance
+      - responsible scaling
+      - societal impacts
+      - trust
+
+  - name: Google DeepMind Careers
+    url: https://deepmind.google/careers/
+    category: frontier-lab
+    priority: 5
+    keywords:
+      - policy
+      - safety
+      - governance
+      - responsibility
+      - public policy
+      - ethics
+
+  - name: METR Careers
+    url: https://metr.org/careers/
+    category: nonprofit
+    priority: 4
+    keywords:
+      - policy
+      - evaluations
+      - safety
+      - governance
+      - risk
+      - fellowship
+
+  - name: Center for AI Safety Careers
+    url: https://safe.ai/careers
+    category: nonprofit
+    priority: 4
+    keywords:
+      - policy
+      - safety
+      - governance
+      - research
+      - fellowship
+
+  - name: Redwood Research Careers
+    url: https://www.redwoodresearch.org/careers
+    category: nonprofit
+    priority: 3
+    keywords:
+      - policy
+      - safety
+      - research
+      - governance
+      - operations
+
+  - name: FAR.AI Careers
+    url: https://www.far.ai/careers
+    category: nonprofit
+    priority: 3
+    keywords:
+      - policy
+      - safety
+      - governance
+      - fellowship
+      - research
